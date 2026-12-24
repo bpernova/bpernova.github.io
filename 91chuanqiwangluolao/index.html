@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91传奇网络_91传奇网络游戏平台_九一传奇网络传奇资源站</title>
+<meta name="description" content="91传奇网络是专注经典传奇游戏的资源与社区平台，提供91传奇网络版本下载、开区资讯、玩家攻略与客服支持，玩法还原、体验流畅。">
+<meta name="keywords" content="91传奇网络,91传奇网络游戏平台,九一传奇网络,传奇网络,传奇版本,传奇开区">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.91chuanqi.example/">
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f4a7d;
+  --accent:#d9762b;
+  --accent-soft:#f7e6d5;
+  --ink:#182234;
+  --ink-2:#4a5870;
+  --line:#e3e8f0;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(27,42,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.8rem;display:grid;place-items:center;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.main-nav{display:none}
+.main-nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.5rem 0}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.main-nav a{
+  display:block;padding:.75rem 4vw;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--line);
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);background:var(--accent-soft);outline:none}
+@media(min-width:900px){
+  .nav-toggle{display:none}
+  .main-nav{display:block;margin-left:auto}
+  .main-nav ul{flex-direction:row;gap:.35rem}
+  .main-nav a{border:0;padding:.45rem .8rem;border-radius:9px;font-size:.95rem}
+}
+/* hero */
+.hero{
+  background:
+    radial-gradient(120% 100% at 85% 0%,rgba(217,118,43,.22),transparent 55%),
+    linear-gradient(160deg,var(--brand) 0%,#233761 55%,#2f4a7d 100%);
+  color:#fff;padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2.4rem,6vw,4.2rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;position:relative;z-index:1}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);margin-bottom:.5em}
+.hero p.lead{color:#d7e0f0;max-width:44rem;font-size:clamp(1rem,1.5vw,1.1rem)}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.badge{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  padding:.28rem .7rem;border-radius:99px;font-size:.82rem;color:#eef3fb;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,118,43,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,118,43,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn:focus-visible{outline:3px solid #ffd9b3;outline-offset:2px}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18)}
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.8rem;
+}
+@media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem .7rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.8rem;color:#c9d6ea}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-2)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:#c9d5ea;box-shadow:0 14px 32px rgba(27,42,74,.13)}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.96rem;margin-bottom:.6rem}
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+@media(min-width:640px){.grid.g2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:.9rem}
+/* tags / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.42rem .95rem;
+  font-size:.9rem;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-line{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-line input{
+  flex:1 1 240px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-line input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.hint{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+.no-result{display:none;padding:1rem;border:1px dashed var(--line);border-radius:10px;color:var(--ink-2);background:#fff}
+.no-result.show{display:block}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{
+  position:relative;padding:0 0 1.35rem 1.5rem;border-left:2px solid var(--line);
+}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(217,118,43,.16);
+}
+.timeline b{display:block;color:var(--brand)}
+.timeline span{font-size:.86rem;color:var(--brand-2);font-weight:600}
+.timeline p{color:var(--ink-2);font-size:.95rem;margin:.25rem 0 0}
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .22s ease;color:var(--accent);font-size:.95rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem;margin:0}
+.faq-item.open .faq-a{max-height:340px}
+/* like / copy panel */
+.panel{
+  background:linear-gradient(140deg,#fff,#f0f4fb);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+  display:grid;gap:1rem;
+}
+@media(min-width:820px){.panel{grid-template-columns:1.4fr 1fr;align-items:center}}
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem 1rem;
+  font-size:.92rem;font-weight:600;color:var(--brand);cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);background:#eff4fb}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.act{background:var(--accent);color:#fff;border-color:var(--accent)}
+/* footer */
+.site-footer{background:var(--brand);color:#c9d6ea;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media(min-width:760px){.footer-grid{grid-template-columns:1.5fr 1fr 1fr}}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.site-footer a:hover{color:#ffb076}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12203a;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:5vw;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--shadow);z-index:80;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--accent)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="91传奇网络 首页">
+      <span class="dot" aria-hidden="true">91</span>91传奇网络
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#versions">版本中心</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#guide">玩法攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系客服</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">经典还原</span>
+          <span class="badge">稳定线路</span>
+          <span class="badge">七×二十四小时服务</span>
+        </div>
+        <h1>91传奇网络 · 老玩家信赖的传奇游戏平台</h1>
+        <p class="lead">91传奇网络专注于经典传奇玩法内容的整理与运营，从版本上新、开区提醒到玩家攻略与客服支持，提供清晰、稳定、易上手的传奇网络体验。无论你偏好复古慢节奏还是高爆轻松局，都能在这里找到合适的入口。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#versions">查看版本中心</a>
+          <a class="btn btn-ghost" href="#news">浏览最新资讯</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>58+</b><span>在营版本</span></div>
+          <div class="stat"><b>12年</b><span>玩家经验沉淀</span></div>
+          <div class="stat"><b>24h</b><span>客服响应</span></div>
+          <div class="stat"><b>99.6%</b><span>线路稳定率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70"
+             alt="91传奇网络玩家在电脑前体验经典传奇游戏的场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于91传奇网络</h2>
+        <p>91传奇网络成立于玩家社群之中，最初只是一群老玩家的版本交流集合，如今已发展为集版本筛选、开区资讯、玩法解读与售后支持于一体的传奇网络服务平台。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="91传奇网络运行中的游戏画面与界面展示" loading="lazy">
+          <h3>版本严选机制</h3>
+          <p>每一个进入91传奇网络版本中心的项目，都经过线路测试、玩法核对与跑区验证三道流程，确保玩法完整、数值合理、不出现频繁掉线。</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="91传奇网络社群交流与玩家组队的场景" loading="lazy">
+          <h3>玩家社群运营</h3>
+          <p>九一传奇网络保留长期社群，老玩家可以在这里交流打法、分享经验，新玩家也能快速找到同区伙伴，避免单人摸索的枯燥。</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70" alt="91传奇网络客服团队处理玩家问题的桌面场景" loading="lazy">
+          <h3>售后与账号支持</h3>
+          <p>91传奇网络提供全时段客服通道，账号异常、版本疑问、活动规则等问题均可在核对后获得明确回复，处理过程留痕可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="versions" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>91传奇网络版本中心</h2>
+        <p>按玩法偏好筛选版本，点击标签即可即时过滤。所有版本均标注定位与适合人群，帮助玩家快速判断。</p>
+      </div>
+
+      <div class="search-line">
+        <label class="sr-only" for="verSearch">搜索版本</label>
+        <input id="verSearch" type="search" placeholder="输入版本名称或关键词，例如：复古、高爆、怀旧…" autocomplete="off">
+      </div>
+      <div class="filter-bar" role="group" aria-label="版本标签筛选">
+        <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="复古" aria-pressed="false">复古</button>
+        <button class="tag" data-tag="高爆" aria-pressed="false">高爆</button>
+        <button class="tag" data-tag="怀旧" aria-pressed="false">怀旧</button>
+        <button class="tag" data-tag="打金" aria-pressed="false">打金</button>
+      </div>
+      <p class="hint" id="verHint" aria-live="polite">当前显示 6 个版本。</p>
+
+      <div class="grid g3" id="verList">
+        <article class="card" data-tag="复古 怀旧" data-name="一路复古">
+          <h3>一路复古</h3>
+          <p>按早期经典节奏设定，升级速度平缓，装备掉落克制。适合喜欢慢慢积累、享受成长过程的91传奇网络老玩家。</p>
+        </article>
+        <article class="card" data-tag="高爆" data-name="爆装狂潮">
+          <h3>爆装狂潮</h3>
+          <p>掉落提升明显，日常收益清晰可见，副本与野外路线都做了优化。适合时间有限、希望短时间内获得反馈的玩家。</p>
+        </article>
+        <article class="card" data-tag="复古" data-name="赤月初心">
+          <h3>赤月初心</h3>
+          <p>经典地图与任务线完整保留，团队配合权重高。91传奇网络在数值上做了细修，减少重复刷取带来的疲劳感。</p>
+        </article>
+        <article class="card" data-tag="怀旧" data-name="沙城旧梦">
+          <h3>沙城旧梦</h3>
+          <p>以攻城玩法为核心，行会争夺节奏紧凑，活动排布规律。适合有固定队伍、喜欢集体作战的传奇网络玩家。</p>
+        </article>
+        <article class="card" data-tag="打金" data-name="金脉计划">
+          <h3>金脉计划</h3>
+          <p>经济系统公开透明，产出与回收保持平衡。91传奇网络为打金路线提供清晰的收益说明，减少信息不对称。</p>
+        </article>
+        <article class="card" data-tag="高爆 打金" data-name="极速怀旧">
+          <h3>极速怀旧</h3>
+          <p>兼顾怀旧手感与快速节奏，前期铺垫缩短，中后期内容充实。适合回归玩家以较低时间成本重新熟悉操作。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配到相关版本，请更换关键词或选择“全部”标签再试。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>91传奇网络资讯动态</h2>
+        <p>版本更新、活动排期与线路调整信息集中发布，方便玩家提前安排时间。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>线路节点优化完成</h3>
+          <p>91传奇网络对主要线路节点进行了带宽扩容与路由调整，高峰时段延迟波动明显收敛，跨区组队时的响应更为连贯。</p>
+        </article>
+        <article class="card">
+          <h3>复古线新增中期内容</h3>
+          <p>“一路复古”更新了中期任务链与两张场景地图，奖励结构保持不变，玩家可在原有节奏下自然推进，不影响平衡。</p>
+        </article>
+        <article class="card">
+          <h3>攻城活动排期调整</h3>
+          <p>为兼顾上班族时间，“沙城旧梦”攻城时段前移，并新增战前公告提醒，行会可提前报备人数以便合理分组。</p>
+        </article>
+        <article class="card">
+          <h3>客服通道扩容说明</h3>
+          <p>91传奇网络客服通道新增语音回访与工单进度查询，遇到账号或规则疑问可凭工单号跟进处理进度。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2rem">近期节点记录</h3>
+      <ul class="timeline">
+        <li><span>2026-12-18</span><b>高爆线掉落系数微调</b><p>“爆装狂潮”对部分低阶装备产出做了上限约束，整体体验更平稳，避免单点产出集中。</p></li>
+        <li><span>2026-12-11</span><b>怀旧线新增师徒机制</b><p>老玩家带新可获得成长加速，双方均不产生额外付费点，属于纯粹的引导型设计。</p></li>
+        <li><span>2026-11-29</span><b>登录流程简化</b><p>91传奇网络的进入流程减少两次跳转，移动端与桌面端体验保持一致。</p></li>
+        <li><span>2026-11-16</span><b>打金线经济面板上线</b><p>产出、消耗与交易流向可查询，帮助玩家判断当前阶段的市场状态。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>91传奇网络玩法攻略</h2>
+        <p>从入门到进阶的基础指引，帮助新玩家少走弯路，也让回归玩家快速找回手感。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>入门：先把主线走完</h3>
+          <p>前期主线提供的技能与装备足以支撑基础成长，建议优先推进而非过早刷野。91传奇网络多个版本都保留了完整主线，按序完成收益更稳。</p>
+        </article>
+        <article class="card">
+          <h3>进阶：组队优于单刷</h3>
+          <p>中后期地图对配合有要求，固定队伍能显著降低消耗。建议在九一传奇网络社群中提前约队，明确分工后效率更高。</p>
+        </article>
+        <article class="card">
+          <h3>经济：先看产出再谈投入</h3>
+          <p>无论复古还是高爆，前期都应先了解本区产出结构，再决定资源分配方向，避免在低回报环节消耗过多时间。</p>
+        </article>
+        <article class="card">
+          <h3>心态：节奏比速度重要</h3>
+          <p>传奇网络的乐趣在于长期积累与团队协作。91传奇网络建议玩家按自身时间安排固定活动，不必跟风追求进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>点击问题查看说明，内容会随版本调整同步更新。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">91传奇网络是什么类型的平台？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>91传奇网络是面向传奇游戏爱好者的资源与社区平台，主要提供版本整理、开区资讯、玩法解读以及售后支持，帮助玩家更清楚地选择适合自己的版本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手应该从哪个版本开始？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>建议从节奏平缓、引导完整的复古或怀旧版本入手，熟悉基础操作与资源逻辑后，再尝试高爆或打金路线，体验会更顺畅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到延迟或掉线怎么处理？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可先检查本地网络并切换线路节点；若问题持续，请通过客服提交出现时间与网络环境，九一传奇网络会依据记录排查节点状态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">版本信息多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>版本中心与资讯动态按周整理，重要调整会在当天同步公告。玩家可通过导航快速查看最新条目，避免错过排期变化。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何反馈建议或问题？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可直接使用本页下方的反馈入口描述具体场景，91传奇网络客服会登记并给出处理周期，涉及规则调整的建议会汇总至运营侧评估。</p></div>
+      </div>
+
+      <div class="panel" style="margin-top:1.6rem">
+        <div>
+          <h3 style="margin-bottom:.4em">觉得这份指引对你有帮助？</h3>
+          <p style="margin-bottom:.2em;color:var(--ink-2)">留下你的赞，或把页面分享给同样在寻找传奇网络入口的朋友。</p>
+        </div>
+        <div class="action-row">
+          <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">1286</span></button>
+          <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="mini-btn" id="favBtn" aria-pressed="false">⭐ 收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>联系91传奇网络客服</h2>
+        <p>账号疑问、版本咨询与活动规则核对，均可通过以下方式取得联系，客服工作时间全天候在线。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card"><h3>在线客服</h3><p>页面右下角浮窗直达，工单可查询处理进度，适合需要留痕的问题反馈。</p></article>
+        <article class="card"><h3>社群支持</h3><p>玩家社群长期开放，组队、交易与经验分享均在群内进行，管理员会及时处理违规信息。</p></article>
+        <article class="card"><h3>合作咨询</h3><p>版本合作与内容共建可提交需求说明，91传奇网络会在核对后回复评估意见与后续安排。</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91传奇网络</h4>
+        <p>专注经典传奇游戏内容与服务，提供清晰的版本选择、稳定的连接体验以及及时的玩家支持。91传奇网络，让每一次上线都值得期待。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#versions">版本中心</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#guide">玩法攻略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系客服</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 91传奇网络 保留所有权利</span>
+      <span>理性游戏 · 合理安排时间</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91传奇网络",
+  "alternateName":"九一传奇网络",
+  "url":"https://www.91chuanqi.example/",
+  "description":"91传奇网络是专注经典传奇游戏的资源与社区平台，提供版本选择、开区资讯、玩法攻略与客服支持。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"91传奇网络",
+    "url":"https://www.91chuanqi.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 版本筛选 + 搜索 */
+  var tags=document.querySelectorAll('.tag');
+  var cards=document.querySelectorAll('#verList .card');
+  var hint=document.getElementById('verHint');
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('verSearch');
+  var activeTag='all', keyword='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk = activeTag==='all' || (card.dataset.tag||'').indexOf(activeTag)>-1;
+      var text=(card.dataset.name+' '+card.textContent).toLowerCase();
+      var keyOk = !keyword || text.indexOf(keyword)>-1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent='当前显示 '+visible+' 个版本。';
+    noResult.classList.toggle('show', visible===0);
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      t.setAttribute('aria-pressed','true');
+      activeTag=t.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',function(){
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  applyFilter();
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false, baseLikes=1286;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('act',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?baseLikes+1:baseLikes;
+    showToast(liked?'感谢你的点赞，已记录 +1':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('act',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'⭐ 收藏';
+    showToast(faved?'已收藏本页，方便下次查看':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给朋友');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享给朋友'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
